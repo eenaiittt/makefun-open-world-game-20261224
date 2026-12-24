@@ -1,0 +1,1 @@
+{"description":"Emberfall Vale — an open world game in static files, no build step.","name":"emberfall-vale","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module"}
